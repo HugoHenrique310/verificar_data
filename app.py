@@ -1,5 +1,5 @@
 from flask import Flask, jsonify
-import datetime
+from datetime import datetime
 
 
 
@@ -27,7 +27,7 @@ def home():
 
 @app.route('/verificar-data/<data_entrada>')
 def verificar_data(data_entrada): #função
-    data_convertida = datetime.strptime(data_entrada, '%Y-%m-%d') #atribuindo valor ano, mês e dia
+    data_convertida = datetime.strptime(data_entrada, '%Y-%m-%d')
     agora_now = datetime.now()
 
     if data_convertida.date() > agora_now.date():  # if da situação
